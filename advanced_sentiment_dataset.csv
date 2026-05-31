@@ -1,0 +1,1001 @@
+review_id,product_name,review_text,rating,sentiment,review_datetime,day
+1,Headphones,Quality is poor,2,Negative,01-07-2025 00:00,Tuesday
+2,Tablet,Okay product but could improve,3,Neutral,19-03-2026 00:00,Thursday
+3,Accessories,Stopped working after few days but could improve,2,Negative,27-11-2024 00:00,Wednesday
+4,Laptop,Okay product but could improve,3,Neutral,25-12-2024 00:00,Wednesday
+5,Laptop,Worst experience ever 😡 but could improve,2,Negative,01-11-2024 00:00,Friday
+6,Smartphone,Worst experience ever 😡,1,Negative,26-05-2025 00:00,Monday
+7,TV,Fine for daily use,3,Neutral,01-07-2025 00:00,Tuesday
+8,Smartwatch,Works as expected,3,Neutral,10-07-2025 00:00,Thursday
+9,Smartwatch,Decent but could be better but could improve,3,Neutral,05-05-2025 00:00,Monday
+10,Headphones,Works as expected but could improve,3,Neutral,11-03-2025 00:00,Tuesday
+11,Laptop,Design is sleek and modern,4,Positive,18-04-2025 00:00,Friday
+12,Headphones,"Loved it, works perfectly",5,Positive,05-06-2025 00:00,Thursday
+13,Smartwatch,Totally worth the money 👍 but could improve,4,Positive,30-01-2025 00:00,Thursday
+14,Accessories,Decent but could be better,3,Neutral,25-12-2024 00:00,Wednesday
+15,Smartphone,Totally worth the money 👍 but could improve,5,Positive,05-02-2026 00:00,Thursday
+16,Laptop,Normal experience,3,Neutral,17-11-2024 00:00,Sunday
+17,Speaker,Worst experience ever 😡,1,Negative,08-09-2025 00:00,Monday
+18,Speaker,Stopped working after few days,2,Negative,11-05-2025 00:00,Sunday
+19,TV,Quality is poor,2,Negative,13-10-2024 00:00,Sunday
+20,Smartphone,Decent but could be better but could improve,3,Neutral,21-06-2025 00:00,Saturday
+21,Smartphone,Totally worth the money 👍,5,Positive,06-08-2025 00:00,Wednesday
+22,Laptop,Great quality and performance,4,Positive,21-10-2025 00:00,Tuesday
+23,Headphones,Amazing product 😍,5,Positive,19-12-2024 00:00,Thursday
+24,Tablet,Okay product,3,Neutral,24-06-2024 00:00,Monday
+25,Accessories,Works as expected,3,Neutral,27-02-2025 00:00,Thursday
+26,Headphones,Waste of money but could improve,2,Negative,21-10-2024 00:00,Monday
+27,Smartwatch,Normal experience,3,Neutral,05-05-2024 00:00,Sunday
+28,Speaker,Quality is poor but could improve,2,Negative,06-06-2024 00:00,Thursday
+29,Tablet,Fine for daily use but could improve,3,Neutral,04-12-2025 00:00,Thursday
+30,Laptop,Quality is poor,1,Negative,03-10-2024 00:00,Thursday
+31,Laptop,Works as expected,3,Neutral,24-09-2025 00:00,Wednesday
+32,TV,Design is sleek and modern,5,Positive,13-05-2024 00:00,Monday
+33,Headphones,Okay product,3,Neutral,08-06-2024 00:00,Saturday
+34,Speaker,Battery drains too fast,2,Negative,29-10-2025 00:00,Wednesday
+35,TV,Battery life is awesome,4,Positive,30-09-2025 00:00,Tuesday
+36,Laptop,Amazing product 😍,5,Positive,26-06-2024 00:00,Wednesday
+37,Smartphone,Quality is poor,2,Negative,06-01-2026 00:00,Tuesday
+38,Laptop,Design is sleek and modern but could improve,4,Positive,06-07-2025 00:00,Sunday
+39,Camera,Not bad not great but could improve,3,Neutral,29-07-2025 00:00,Tuesday
+40,Smartwatch,"Superb experience, highly recommend",5,Positive,14-04-2025 00:00,Monday
+41,Camera,Great quality and performance but could improve,4,Positive,19-02-2026 00:00,Thursday
+42,Smartphone,Design is sleek and modern,5,Positive,28-03-2025 00:00,Friday
+43,Tablet,Average performance but could improve,3,Neutral,07-06-2024 00:00,Friday
+44,Smartwatch,Works as expected,3,Neutral,15-06-2024 00:00,Saturday
+45,Smartwatch,Works as expected,3,Neutral,12-10-2025 00:00,Sunday
+46,Smartphone,Quality is poor,1,Negative,03-07-2024 00:00,Wednesday
+47,Speaker,Decent but could be better but could improve,3,Neutral,12-09-2024 00:00,Thursday
+48,Speaker,Waste of money,1,Negative,03-08-2024 00:00,Saturday
+49,Smartphone,Waste of money but could improve,2,Negative,09-04-2025 00:00,Wednesday
+50,Camera,Great quality and performance but could improve,5,Positive,18-07-2025 00:00,Friday
+51,Laptop,Totally worth the money 👍,4,Positive,16-09-2024 00:00,Monday
+52,Smartphone,Not working properly,1,Negative,30-06-2024 00:00,Sunday
+53,Headphones,Great quality and performance,4,Positive,12-02-2025 00:00,Wednesday
+54,Speaker,Battery drains too fast but could improve,1,Negative,26-08-2024 00:00,Monday
+55,Laptop,Design is sleek and modern,5,Positive,14-07-2025 00:00,Monday
+56,Smartphone,Decent but could be better,3,Neutral,22-10-2024 00:00,Tuesday
+57,Laptop,Design is sleek and modern,4,Positive,23-12-2025 00:00,Tuesday
+58,Smartwatch,"Superb experience, highly recommend",4,Positive,15-03-2026 00:00,Sunday
+59,Smartwatch,Very खराब product but could improve,1,Negative,12-07-2025 00:00,Saturday
+60,Smartphone,Great quality and performance but could improve,5,Positive,12-06-2025 00:00,Thursday
+61,Speaker,Works as expected,3,Neutral,16-12-2025 00:01,Tuesday
+62,Camera,Decent but could be better but could improve,3,Neutral,16-12-2024 00:01,Monday
+63,Tablet,Design is sleek and modern,4,Positive,15-11-2024 00:01,Friday
+64,Headphones,Quality is poor,1,Negative,09-01-2026 00:01,Friday
+65,Smartphone,"Loved it, works perfectly",4,Positive,20-07-2025 00:01,Sunday
+66,Speaker,"Loved it, works perfectly",4,Positive,19-01-2026 00:01,Monday
+67,Laptop,Very खराब product,1,Negative,16-05-2025 00:01,Friday
+68,TV,Worst experience ever 😡,2,Negative,06-06-2025 00:01,Friday
+69,Smartwatch,Decent but could be better,3,Neutral,16-08-2024 00:01,Friday
+70,Camera,Normal experience,3,Neutral,11-03-2025 00:01,Tuesday
+71,Tablet,Stopped working after few days,1,Negative,03-01-2025 00:01,Friday
+72,Smartwatch,Decent but could be better,3,Neutral,05-11-2025 00:01,Wednesday
+73,Laptop,Decent but could be better,3,Neutral,12-03-2026 00:01,Thursday
+74,Speaker,Totally worth the money 👍 but could improve,4,Positive,05-04-2026 00:01,Sunday
+75,Laptop,Very खराब product,1,Negative,30-07-2024 00:01,Tuesday
+76,Accessories,Great quality and performance,5,Positive,14-04-2025 00:01,Monday
+77,Camera,Decent but could be better,3,Neutral,29-12-2025 00:01,Monday
+78,Tablet,Stopped working after few days,1,Negative,07-01-2026 00:01,Wednesday
+79,Laptop,Stopped working after few days,1,Negative,25-04-2025 00:01,Friday
+80,TV,Okay product but could improve,3,Neutral,24-07-2025 00:01,Thursday
+81,TV,Not working properly but could improve,1,Negative,28-11-2025 00:01,Friday
+82,Speaker,Very खराब product,2,Negative,18-01-2026 00:01,Sunday
+83,Tablet,Worst experience ever 😡 but could improve,1,Negative,27-01-2025 00:01,Monday
+84,Speaker,Very खराब product,1,Negative,18-10-2024 00:01,Friday
+85,Speaker,Not working properly but could improve,2,Negative,23-11-2025 00:01,Sunday
+86,Speaker,"Loved it, works perfectly",5,Positive,02-06-2025 00:01,Monday
+87,TV,Worst experience ever 😡 but could improve,1,Negative,28-11-2024 00:01,Thursday
+88,Speaker,Design is sleek and modern but could improve,5,Positive,06-12-2024 00:01,Friday
+89,Laptop,Average performance,3,Neutral,29-09-2025 00:01,Monday
+90,Laptop,"Loved it, works perfectly",4,Positive,31-08-2025 00:01,Sunday
+91,TV,"Loved it, works perfectly",4,Positive,20-12-2024 00:01,Friday
+92,Laptop,Works as expected,3,Neutral,14-06-2024 00:01,Friday
+93,Speaker,Waste of money,1,Negative,12-08-2025 00:01,Tuesday
+94,Smartphone,Normal experience,3,Neutral,19-09-2025 00:01,Friday
+95,Camera,Not working properly,1,Negative,27-03-2025 00:01,Thursday
+96,Speaker,Battery life is awesome,5,Positive,22-10-2025 00:01,Wednesday
+97,Smartwatch,Very खराब product,2,Negative,24-11-2025 00:01,Monday
+98,Smartphone,Normal experience,3,Neutral,19-11-2024 00:01,Tuesday
+99,Smartphone,Totally worth the money 👍,5,Positive,14-07-2025 00:01,Monday
+100,Speaker,Not bad not great,3,Neutral,25-11-2025 00:01,Tuesday
+101,Smartphone,Battery life is awesome,5,Positive,27-04-2024 00:01,Saturday
+102,Speaker,"Loved it, works perfectly but could improve",4,Positive,28-01-2026 00:01,Wednesday
+103,Headphones,"Loved it, works perfectly",5,Positive,19-09-2024 00:01,Thursday
+104,Headphones,Totally worth the money 👍,4,Positive,17-04-2025 00:01,Thursday
+105,Camera,Design is sleek and modern,4,Positive,03-09-2025 00:01,Wednesday
+106,Smartwatch,Decent but could be better,3,Neutral,01-09-2024 00:01,Sunday
+107,Headphones,Not bad not great,3,Neutral,18-11-2025 00:01,Tuesday
+108,Laptop,"Superb experience, highly recommend",5,Positive,01-05-2025 00:01,Thursday
+109,TV,"Loved it, works perfectly",5,Positive,03-11-2024 00:01,Sunday
+110,Smartphone,Works as expected but could improve,3,Neutral,06-02-2025 00:01,Thursday
+111,Headphones,Not working properly,2,Negative,16-09-2025 00:01,Tuesday
+112,Speaker,Great quality and performance,5,Positive,11-05-2025 00:01,Sunday
+113,Speaker,Not bad not great but could improve,3,Neutral,03-01-2025 00:01,Friday
+114,Smartwatch,Amazing product 😍 but could improve,5,Positive,26-12-2025 00:01,Friday
+115,Accessories,Amazing product 😍,5,Positive,03-11-2025 00:01,Monday
+116,Laptop,Design is sleek and modern,4,Positive,24-11-2024 00:01,Sunday
+117,Smartphone,Fine for daily use but could improve,3,Neutral,18-12-2024 00:01,Wednesday
+118,Headphones,Okay product,3,Neutral,10-04-2025 00:01,Thursday
+119,Smartwatch,Design is sleek and modern,4,Positive,17-08-2025 00:01,Sunday
+120,Headphones,Stopped working after few days but could improve,1,Negative,30-11-2024 00:01,Saturday
+121,Smartwatch,Waste of money,1,Negative,14-02-2026 00:02,Saturday
+122,Accessories,Design is sleek and modern,4,Positive,30-01-2025 00:02,Thursday
+123,Smartphone,Waste of money but could improve,2,Negative,08-02-2026 00:02,Sunday
+124,Speaker,Quality is poor but could improve,1,Negative,27-03-2025 00:02,Thursday
+125,Speaker,Normal experience,3,Neutral,02-08-2025 00:02,Saturday
+126,Camera,Normal experience,3,Neutral,29-11-2024 00:02,Friday
+127,Speaker,Quality is poor,1,Negative,28-03-2025 00:02,Friday
+128,Tablet,Normal experience but could improve,3,Neutral,26-02-2025 00:02,Wednesday
+129,Headphones,Amazing product 😍,4,Positive,19-11-2024 00:02,Tuesday
+130,Accessories,Amazing product 😍 but could improve,4,Positive,25-03-2025 00:02,Tuesday
+131,Smartwatch,Totally worth the money 👍 but could improve,5,Positive,04-05-2025 00:02,Sunday
+132,Laptop,Design is sleek and modern,5,Positive,19-11-2024 00:02,Tuesday
+133,Headphones,Decent but could be better,3,Neutral,14-03-2025 00:02,Friday
+134,TV,Not bad not great but could improve,3,Neutral,03-04-2025 00:02,Thursday
+135,Smartwatch,Battery drains too fast,2,Negative,07-11-2025 00:02,Friday
+136,Speaker,Great quality and performance,5,Positive,08-12-2025 00:02,Monday
+137,Accessories,Okay product but could improve,3,Neutral,22-01-2025 00:02,Wednesday
+138,Accessories,Quality is poor,2,Negative,04-03-2026 00:02,Wednesday
+139,Smartphone,Stopped working after few days,1,Negative,29-09-2024 00:02,Sunday
+140,Camera,Works as expected,3,Neutral,29-09-2025 00:02,Monday
+141,Smartphone,"Loved it, works perfectly but could improve",4,Positive,09-07-2024 00:02,Tuesday
+142,TV,"Loved it, works perfectly",4,Positive,29-04-2025 00:02,Tuesday
+143,Tablet,Great quality and performance,4,Positive,14-10-2024 00:02,Monday
+144,Accessories,Worst experience ever 😡,1,Negative,20-10-2024 00:02,Sunday
+145,Smartphone,Battery life is awesome,5,Positive,08-07-2025 00:02,Tuesday
+146,Camera,Battery life is awesome,4,Positive,14-01-2026 00:02,Wednesday
+147,Smartwatch,Not working properly,1,Negative,23-01-2025 00:02,Thursday
+148,Smartwatch,Quality is poor,2,Negative,15-07-2025 00:02,Tuesday
+149,Camera,Amazing product 😍,4,Positive,03-08-2025 00:02,Sunday
+150,Laptop,Amazing product 😍 but could improve,5,Positive,31-07-2025 00:02,Thursday
+151,Headphones,Average performance,3,Neutral,29-05-2024 00:02,Wednesday
+152,Camera,Not bad not great,3,Neutral,21-04-2024 00:02,Sunday
+153,TV,Great quality and performance,5,Positive,17-02-2025 00:02,Monday
+154,Accessories,Great quality and performance,4,Positive,26-10-2024 00:02,Saturday
+155,Smartphone,Okay product,3,Neutral,23-02-2025 00:02,Sunday
+156,TV,"Superb experience, highly recommend",4,Positive,13-06-2024 00:02,Thursday
+157,Smartphone,Battery life is awesome but could improve,4,Positive,25-09-2024 00:02,Wednesday
+158,TV,Not working properly but could improve,2,Negative,10-01-2025 00:02,Friday
+159,Smartphone,Works as expected but could improve,3,Neutral,17-06-2025 00:02,Tuesday
+160,TV,Battery drains too fast,2,Negative,23-12-2024 00:02,Monday
+161,Smartwatch,Worst experience ever 😡,2,Negative,15-06-2025 00:02,Sunday
+162,Smartwatch,Design is sleek and modern,5,Positive,26-08-2025 00:02,Tuesday
+163,Headphones,Totally worth the money 👍,5,Positive,13-10-2025 00:02,Monday
+164,Headphones,Amazing product 😍 but could improve,4,Positive,13-06-2025 00:02,Friday
+165,Laptop,Decent but could be better,3,Neutral,08-03-2025 00:02,Saturday
+166,Smartphone,Average performance,3,Neutral,15-11-2025 00:02,Saturday
+167,TV,Average performance,3,Neutral,06-07-2024 00:02,Saturday
+168,Headphones,"Superb experience, highly recommend",4,Positive,12-12-2025 00:02,Friday
+169,Speaker,Not working properly but could improve,2,Negative,31-07-2025 00:02,Thursday
+170,Camera,Waste of money,1,Negative,19-03-2026 00:02,Thursday
+171,Camera,Waste of money,2,Negative,30-05-2025 00:02,Friday
+172,Headphones,Not working properly,1,Negative,14-09-2025 00:02,Sunday
+173,TV,Decent but could be better,3,Neutral,19-09-2025 00:02,Friday
+174,TV,"Loved it, works perfectly but could improve",4,Positive,11-11-2025 00:02,Tuesday
+175,Tablet,Amazing product 😍,4,Positive,04-12-2024 00:02,Wednesday
+176,Speaker,Amazing product 😍,5,Positive,13-11-2025 00:02,Thursday
+177,Smartwatch,Amazing product 😍,4,Positive,05-04-2026 00:02,Sunday
+178,Tablet,Design is sleek and modern,4,Positive,18-01-2025 00:02,Saturday
+179,TV,Decent but could be better,3,Neutral,05-12-2025 00:02,Friday
+180,Laptop,Totally worth the money 👍,4,Positive,25-02-2025 00:02,Tuesday
+181,Headphones,Average performance but could improve,3,Neutral,13-03-2026 00:03,Friday
+182,Speaker,"Superb experience, highly recommend but could improve",4,Positive,29-06-2025 00:03,Sunday
+183,Speaker,Amazing product 😍,5,Positive,05-02-2026 00:03,Thursday
+184,Headphones,Great quality and performance but could improve,4,Positive,22-09-2024 00:03,Sunday
+185,Smartwatch,Okay product but could improve,3,Neutral,24-01-2025 00:03,Friday
+186,Laptop,Works as expected but could improve,3,Neutral,20-10-2025 00:03,Monday
+187,Laptop,Worst experience ever 😡,1,Negative,07-09-2025 00:03,Sunday
+188,Speaker,Not working properly,2,Negative,23-08-2025 00:03,Saturday
+189,Speaker,Quality is poor,2,Negative,17-01-2026 00:03,Saturday
+190,Smartwatch,Okay product,3,Neutral,10-04-2025 00:03,Thursday
+191,Smartwatch,Average performance,3,Neutral,25-09-2025 00:03,Thursday
+192,Laptop,"Loved it, works perfectly",5,Positive,07-04-2025 00:03,Monday
+193,Smartphone,Amazing product 😍,5,Positive,14-04-2025 00:03,Monday
+194,Smartwatch,Normal experience,3,Neutral,22-04-2025 00:03,Tuesday
+195,Camera,Stopped working after few days but could improve,2,Negative,10-05-2024 00:03,Friday
+196,Camera,Battery life is awesome,5,Positive,02-01-2025 00:03,Thursday
+197,Smartphone,Okay product,3,Neutral,01-02-2025 00:03,Saturday
+198,TV,Average performance,3,Neutral,18-02-2026 00:03,Wednesday
+199,Headphones,Works as expected but could improve,3,Neutral,24-07-2024 00:03,Wednesday
+200,TV,Normal experience but could improve,3,Neutral,01-02-2026 00:03,Sunday
+201,Smartwatch,Not bad not great,3,Neutral,26-11-2025 00:03,Wednesday
+202,Laptop,Waste of money,1,Negative,25-06-2025 00:03,Wednesday
+203,Tablet,Okay product,3,Neutral,03-12-2025 00:03,Wednesday
+204,Headphones,Amazing product 😍 but could improve,5,Positive,23-05-2024 00:03,Thursday
+205,Headphones,Normal experience but could improve,3,Neutral,26-03-2026 00:03,Thursday
+206,TV,"Loved it, works perfectly but could improve",4,Positive,20-09-2025 00:03,Saturday
+207,Camera,Normal experience,3,Neutral,29-06-2024 00:03,Saturday
+208,Accessories,Battery drains too fast,1,Negative,06-02-2026 00:03,Friday
+209,Laptop,Stopped working after few days,1,Negative,26-12-2025 00:03,Friday
+210,Speaker,Design is sleek and modern,5,Positive,20-06-2024 00:03,Thursday
+211,Laptop,Not bad not great but could improve,3,Neutral,25-06-2025 00:03,Wednesday
+212,Tablet,Amazing product 😍,5,Positive,12-03-2025 00:03,Wednesday
+213,Camera,Totally worth the money 👍 but could improve,5,Positive,02-08-2024 00:03,Friday
+214,Accessories,"Superb experience, highly recommend",4,Positive,15-03-2025 00:03,Saturday
+215,Speaker,Works as expected,3,Neutral,18-06-2025 00:03,Wednesday
+216,Laptop,Not bad not great,3,Neutral,12-03-2025 00:03,Wednesday
+217,TV,Stopped working after few days,2,Negative,07-08-2024 00:03,Wednesday
+218,TV,Battery life is awesome,4,Positive,06-06-2024 00:03,Thursday
+219,Smartwatch,Very खराब product,2,Negative,16-12-2024 00:03,Monday
+220,Accessories,"Superb experience, highly recommend",5,Positive,10-03-2025 00:03,Monday
+221,Laptop,Design is sleek and modern,4,Positive,02-03-2025 00:03,Sunday
+222,Smartphone,Battery life is awesome,4,Positive,25-12-2025 00:03,Thursday
+223,Speaker,"Loved it, works perfectly",5,Positive,29-09-2024 00:03,Sunday
+224,Tablet,Decent but could be better but could improve,3,Neutral,15-11-2025 00:03,Saturday
+225,Camera,Average performance,3,Neutral,25-01-2025 00:03,Saturday
+226,Laptop,Battery life is awesome,4,Positive,01-04-2026 00:03,Wednesday
+227,Headphones,Battery life is awesome,4,Positive,17-02-2026 00:03,Tuesday
+228,Headphones,Amazing product 😍 but could improve,4,Positive,12-03-2025 00:03,Wednesday
+229,Smartwatch,Not bad not great,3,Neutral,16-06-2025 00:03,Monday
+230,Camera,"Loved it, works perfectly",4,Positive,27-04-2025 00:03,Sunday
+231,Speaker,Not working properly,2,Negative,08-09-2025 00:03,Monday
+232,Camera,"Superb experience, highly recommend but could improve",5,Positive,20-03-2025 00:03,Thursday
+233,Tablet,Decent but could be better but could improve,3,Neutral,06-12-2025 00:03,Saturday
+234,Speaker,Average performance,3,Neutral,22-01-2026 00:03,Thursday
+235,Camera,"Superb experience, highly recommend",5,Positive,19-05-2025 00:03,Monday
+236,Accessories,Amazing product 😍,4,Positive,27-01-2025 00:03,Monday
+237,Tablet,"Loved it, works perfectly but could improve",4,Positive,28-03-2025 00:03,Friday
+238,TV,Works as expected,3,Neutral,28-11-2025 00:03,Friday
+239,Speaker,Battery life is awesome,4,Positive,04-06-2025 00:03,Wednesday
+240,Accessories,"Superb experience, highly recommend",4,Positive,24-01-2026 00:03,Saturday
+241,TV,Not working properly but could improve,1,Negative,19-10-2024 00:04,Saturday
+242,TV,Average performance,3,Neutral,16-06-2024 00:04,Sunday
+243,Speaker,Waste of money but could improve,1,Negative,24-02-2025 00:04,Monday
+244,Tablet,Worst experience ever 😡 but could improve,1,Negative,02-07-2024 00:04,Tuesday
+245,Smartwatch,Not bad not great,3,Neutral,17-08-2024 00:04,Saturday
+246,Headphones,Great quality and performance but could improve,4,Positive,07-11-2024 00:04,Thursday
+247,Laptop,Normal experience but could improve,3,Neutral,08-04-2026 00:04,Wednesday
+248,Smartwatch,Okay product,3,Neutral,24-10-2025 00:04,Friday
+249,TV,Battery drains too fast,1,Negative,08-11-2025 00:04,Saturday
+250,Camera,Totally worth the money 👍,5,Positive,25-01-2026 00:04,Sunday
+251,Smartphone,"Loved it, works perfectly but could improve",5,Positive,02-04-2025 00:04,Wednesday
+252,Accessories,Amazing product 😍 but could improve,4,Positive,04-05-2024 00:04,Saturday
+253,Smartwatch,Very खराब product,1,Negative,31-01-2025 00:04,Friday
+254,Camera,Amazing product 😍,5,Positive,13-12-2024 00:04,Friday
+255,Smartphone,"Superb experience, highly recommend",5,Positive,04-12-2024 00:04,Wednesday
+256,Smartphone,Battery life is awesome,5,Positive,04-01-2025 00:04,Saturday
+257,TV,Okay product,3,Neutral,04-12-2024 00:04,Wednesday
+258,Camera,Fine for daily use,3,Neutral,16-01-2026 00:04,Friday
+259,Speaker,Average performance,3,Neutral,17-10-2025 00:04,Friday
+260,TV,Stopped working after few days,1,Negative,25-02-2025 00:04,Tuesday
+261,Smartwatch,Great quality and performance,4,Positive,07-01-2026 00:04,Wednesday
+262,Laptop,Design is sleek and modern,4,Positive,21-10-2025 00:04,Tuesday
+263,TV,Average performance,3,Neutral,15-09-2024 00:04,Sunday
+264,Headphones,Waste of money,2,Negative,21-01-2025 00:04,Tuesday
+265,TV,Works as expected but could improve,3,Neutral,05-03-2025 00:04,Wednesday
+266,Tablet,Fine for daily use,3,Neutral,06-07-2024 00:04,Saturday
+267,TV,Not working properly but could improve,2,Negative,07-01-2025 00:04,Tuesday
+268,Smartphone,Not working properly but could improve,1,Negative,23-01-2026 00:04,Friday
+269,Laptop,Decent but could be better,3,Neutral,18-06-2025 00:04,Wednesday
+270,Camera,Fine for daily use but could improve,3,Neutral,20-02-2025 00:04,Thursday
+271,Smartphone,Very खराब product,2,Negative,26-03-2025 00:04,Wednesday
+272,Speaker,Great quality and performance,5,Positive,10-03-2026 00:04,Tuesday
+273,Accessories,Okay product,3,Neutral,22-04-2025 00:04,Tuesday
+274,Smartphone,Amazing product 😍 but could improve,4,Positive,24-04-2025 00:04,Thursday
+275,Smartphone,Amazing product 😍 but could improve,5,Positive,15-09-2024 00:04,Sunday
+276,TV,Normal experience,3,Neutral,20-05-2024 00:04,Monday
+277,Headphones,Decent but could be better but could improve,3,Neutral,21-05-2025 00:04,Wednesday
+278,Speaker,Normal experience,3,Neutral,14-02-2026 00:04,Saturday
+279,Accessories,Amazing product 😍,4,Positive,30-07-2025 00:04,Wednesday
+280,Smartwatch,Fine for daily use but could improve,3,Neutral,27-08-2025 00:04,Wednesday
+281,TV,Totally worth the money 👍,4,Positive,08-01-2026 00:04,Thursday
+282,Accessories,Not bad not great but could improve,3,Neutral,23-10-2024 00:04,Wednesday
+283,Tablet,Normal experience,3,Neutral,04-07-2025 00:04,Friday
+284,Camera,Fine for daily use but could improve,3,Neutral,19-03-2026 00:04,Thursday
+285,Headphones,Not bad not great but could improve,3,Neutral,21-10-2024 00:04,Monday
+286,Camera,"Superb experience, highly recommend but could improve",5,Positive,02-01-2025 00:04,Thursday
+287,Laptop,"Superb experience, highly recommend but could improve",5,Positive,11-06-2024 00:04,Tuesday
+288,Tablet,Amazing product 😍,5,Positive,11-02-2026 00:04,Wednesday
+289,Speaker,Stopped working after few days,1,Negative,08-01-2025 00:04,Wednesday
+290,Speaker,Not bad not great,3,Neutral,27-05-2025 00:04,Tuesday
+291,Tablet,Very खराब product,2,Negative,13-01-2026 00:04,Tuesday
+292,Accessories,Works as expected,3,Neutral,11-12-2024 00:04,Wednesday
+293,Laptop,Worst experience ever 😡,2,Negative,25-10-2025 00:04,Saturday
+294,Headphones,Totally worth the money 👍,4,Positive,29-11-2025 00:04,Saturday
+295,Tablet,Not working properly,2,Negative,28-06-2025 00:04,Saturday
+296,Laptop,Quality is poor but could improve,2,Negative,14-06-2024 00:04,Friday
+297,Smartwatch,Works as expected,3,Neutral,04-09-2025 00:04,Thursday
+298,Headphones,Fine for daily use but could improve,3,Neutral,11-12-2024 00:04,Wednesday
+299,Tablet,"Superb experience, highly recommend",5,Positive,10-12-2025 00:04,Wednesday
+300,Laptop,Great quality and performance,5,Positive,14-03-2025 00:04,Friday
+301,TV,Great quality and performance,4,Positive,22-01-2025 00:05,Wednesday
+302,Tablet,Design is sleek and modern,5,Positive,29-07-2025 00:05,Tuesday
+303,Camera,Totally worth the money 👍,4,Positive,17-07-2024 00:05,Wednesday
+304,Tablet,Battery drains too fast but could improve,1,Negative,24-03-2025 00:05,Monday
+305,Laptop,"Superb experience, highly recommend",5,Positive,09-10-2024 00:05,Wednesday
+306,Smartphone,Very खराब product,2,Negative,08-08-2025 00:05,Friday
+307,TV,Normal experience,3,Neutral,29-05-2025 00:05,Thursday
+308,Laptop,Decent but could be better but could improve,3,Neutral,17-01-2026 00:05,Saturday
+309,Speaker,Works as expected,3,Neutral,06-06-2025 00:05,Friday
+310,Camera,Totally worth the money 👍 but could improve,5,Positive,26-05-2024 00:05,Sunday
+311,Camera,Fine for daily use,3,Neutral,14-08-2024 00:05,Wednesday
+312,Headphones,Great quality and performance,4,Positive,06-07-2025 00:05,Sunday
+313,Tablet,"Loved it, works perfectly",4,Positive,06-09-2024 00:05,Friday
+314,Accessories,Not bad not great,3,Neutral,24-10-2024 00:05,Thursday
+315,Camera,Not bad not great but could improve,3,Neutral,11-03-2026 00:05,Wednesday
+316,TV,Design is sleek and modern,5,Positive,26-05-2024 00:05,Sunday
+317,Tablet,Decent but could be better but could improve,3,Neutral,04-08-2025 00:05,Monday
+318,TV,Battery drains too fast but could improve,2,Negative,09-02-2025 00:05,Sunday
+319,Smartphone,Quality is poor,2,Negative,03-08-2025 00:05,Sunday
+320,TV,Quality is poor,2,Negative,07-07-2025 00:05,Monday
+321,Smartphone,Worst experience ever 😡,2,Negative,28-02-2026 00:05,Saturday
+322,Laptop,Battery life is awesome,4,Positive,12-01-2025 00:05,Sunday
+323,Camera,"Loved it, works perfectly",4,Positive,04-11-2025 00:05,Tuesday
+324,Camera,Not working properly,2,Negative,26-06-2024 00:05,Wednesday
+325,TV,Not bad not great,3,Neutral,22-06-2025 00:05,Sunday
+326,Smartwatch,Great quality and performance but could improve,4,Positive,13-03-2026 00:05,Friday
+327,Camera,Very खराब product,1,Negative,10-08-2025 00:05,Sunday
+328,Laptop,Battery drains too fast,2,Negative,14-10-2024 00:05,Monday
+329,Tablet,Decent but could be better but could improve,3,Neutral,25-05-2024 00:05,Saturday
+330,Accessories,Battery life is awesome but could improve,4,Positive,05-11-2025 00:05,Wednesday
+331,Laptop,Normal experience,3,Neutral,22-08-2025 00:05,Friday
+332,Camera,Design is sleek and modern but could improve,5,Positive,15-09-2025 00:05,Monday
+333,TV,Battery drains too fast,1,Negative,26-12-2025 00:05,Friday
+334,Accessories,Normal experience,3,Neutral,06-07-2024 00:05,Saturday
+335,TV,Waste of money but could improve,1,Negative,19-07-2025 00:05,Saturday
+336,Camera,Great quality and performance,5,Positive,20-02-2026 00:05,Friday
+337,Speaker,Average performance,3,Neutral,08-07-2024 00:05,Monday
+338,TV,Works as expected,3,Neutral,01-07-2024 00:05,Monday
+339,Laptop,Totally worth the money 👍,5,Positive,10-11-2024 00:05,Sunday
+340,Camera,Stopped working after few days,1,Negative,05-07-2024 00:05,Friday
+341,Smartphone,Works as expected,3,Neutral,17-08-2025 00:05,Sunday
+342,Smartphone,Stopped working after few days,1,Negative,02-10-2025 00:05,Thursday
+343,Speaker,Battery life is awesome but could improve,5,Positive,05-03-2025 00:05,Wednesday
+344,Laptop,Stopped working after few days,1,Negative,06-09-2024 00:05,Friday
+345,Accessories,Average performance but could improve,3,Neutral,14-01-2025 00:05,Tuesday
+346,TV,Not working properly,2,Negative,21-02-2025 00:05,Friday
+347,Smartphone,Okay product but could improve,3,Neutral,12-08-2024 00:05,Monday
+348,Accessories,Decent but could be better,3,Neutral,06-04-2026 00:05,Monday
+349,Smartwatch,"Superb experience, highly recommend",4,Positive,28-11-2025 00:05,Friday
+350,Speaker,Battery drains too fast but could improve,1,Negative,07-07-2025 00:05,Monday
+351,Speaker,Normal experience,3,Neutral,13-04-2026 00:05,Monday
+352,Accessories,Battery life is awesome but could improve,5,Positive,04-09-2025 00:05,Thursday
+353,Camera,Decent but could be better but could improve,3,Neutral,25-11-2025 00:05,Tuesday
+354,Laptop,Fine for daily use,3,Neutral,10-04-2026 00:05,Friday
+355,Camera,Amazing product 😍 but could improve,4,Positive,05-09-2024 00:05,Thursday
+356,Speaker,Normal experience but could improve,3,Neutral,01-09-2024 00:05,Sunday
+357,Tablet,Battery life is awesome but could improve,4,Positive,23-03-2025 00:05,Sunday
+358,Smartwatch,Amazing product 😍 but could improve,4,Positive,29-07-2025 00:05,Tuesday
+359,Laptop,Okay product,3,Neutral,23-04-2024 00:05,Tuesday
+360,Headphones,Design is sleek and modern,4,Positive,14-12-2024 00:05,Saturday
+361,Tablet,Not working properly but could improve,1,Negative,18-09-2025 00:06,Thursday
+362,Smartphone,Totally worth the money 👍 but could improve,4,Positive,17-01-2026 00:06,Saturday
+363,TV,Not bad not great,3,Neutral,12-03-2025 00:06,Wednesday
+364,Smartwatch,Worst experience ever 😡,1,Negative,19-02-2025 00:06,Wednesday
+365,Camera,Normal experience but could improve,3,Neutral,10-01-2025 00:06,Friday
+366,Smartwatch,Great quality and performance,5,Positive,13-06-2025 00:06,Friday
+367,Laptop,Okay product,3,Neutral,09-04-2026 00:06,Thursday
+368,Headphones,Fine for daily use,3,Neutral,02-12-2025 00:06,Tuesday
+369,Headphones,Normal experience,3,Neutral,13-06-2024 00:06,Thursday
+370,Headphones,Quality is poor,1,Negative,17-02-2026 00:06,Tuesday
+371,Headphones,Not working properly,1,Negative,25-01-2025 00:06,Saturday
+372,Accessories,Amazing product 😍 but could improve,4,Positive,22-08-2025 00:06,Friday
+373,Accessories,Fine for daily use,3,Neutral,06-04-2025 00:06,Sunday
+374,TV,Waste of money,2,Negative,08-09-2024 00:06,Sunday
+375,Laptop,Average performance but could improve,3,Neutral,01-08-2024 00:06,Thursday
+376,Tablet,Not bad not great,3,Neutral,30-01-2026 00:06,Friday
+377,TV,Great quality and performance,4,Positive,20-02-2025 00:06,Thursday
+378,Camera,Amazing product 😍,5,Positive,08-11-2025 00:06,Saturday
+379,Tablet,Totally worth the money 👍 but could improve,4,Positive,03-06-2025 00:06,Tuesday
+380,Smartphone,"Superb experience, highly recommend",4,Positive,09-05-2025 00:06,Friday
+381,Laptop,Worst experience ever 😡,2,Negative,11-08-2025 00:06,Monday
+382,Laptop,Works as expected but could improve,3,Neutral,31-10-2025 00:06,Friday
+383,Speaker,Amazing product 😍 but could improve,4,Positive,12-12-2024 00:06,Thursday
+384,Tablet,Average performance,3,Neutral,07-06-2024 00:06,Friday
+385,Headphones,Great quality and performance,4,Positive,24-09-2025 00:06,Wednesday
+386,Speaker,Not working properly,1,Negative,12-08-2025 00:06,Tuesday
+387,TV,Stopped working after few days,1,Negative,21-02-2026 00:06,Saturday
+388,Smartwatch,Worst experience ever 😡,2,Negative,09-04-2026 00:06,Thursday
+389,Accessories,Great quality and performance,4,Positive,31-01-2026 00:06,Saturday
+390,TV,Great quality and performance but could improve,5,Positive,02-03-2025 00:06,Sunday
+391,Tablet,"Loved it, works perfectly",5,Positive,25-05-2024 00:06,Saturday
+392,Laptop,Not working properly,2,Negative,25-04-2024 00:06,Thursday
+393,TV,Not working properly,1,Negative,14-07-2024 00:06,Sunday
+394,Camera,"Superb experience, highly recommend but could improve",4,Positive,30-06-2025 00:06,Monday
+395,Camera,Not working properly but could improve,1,Negative,21-09-2024 00:06,Saturday
+396,Smartwatch,"Loved it, works perfectly",4,Positive,16-09-2024 00:06,Monday
+397,Laptop,Worst experience ever 😡,2,Negative,08-10-2024 00:06,Tuesday
+398,Camera,Quality is poor,2,Negative,10-10-2025 00:06,Friday
+399,TV,Waste of money,2,Negative,27-02-2026 00:06,Friday
+400,Laptop,Battery life is awesome,5,Positive,05-04-2025 00:06,Saturday
+401,Camera,Works as expected,3,Neutral,25-12-2025 00:06,Thursday
+402,Smartphone,Average performance but could improve,3,Neutral,26-12-2025 00:06,Friday
+403,Headphones,Battery drains too fast,1,Negative,19-09-2025 00:06,Friday
+404,Camera,Battery life is awesome,4,Positive,08-10-2025 00:06,Wednesday
+405,Speaker,Amazing product 😍 but could improve,5,Positive,01-10-2025 00:06,Wednesday
+406,Camera,Totally worth the money 👍,4,Positive,27-09-2025 00:06,Saturday
+407,Tablet,"Loved it, works perfectly",5,Positive,09-11-2025 00:06,Sunday
+408,Camera,Not working properly,2,Negative,21-08-2025 00:06,Thursday
+409,Tablet,Not bad not great,3,Neutral,26-09-2024 00:06,Thursday
+410,Smartwatch,Great quality and performance,5,Positive,09-08-2025 00:06,Saturday
+411,Tablet,Design is sleek and modern,4,Positive,03-02-2026 00:06,Tuesday
+412,Tablet,Battery life is awesome,5,Positive,31-03-2026 00:06,Tuesday
+413,Headphones,Amazing product 😍 but could improve,5,Positive,14-03-2025 00:06,Friday
+414,Smartwatch,Waste of money,2,Negative,10-04-2025 00:06,Thursday
+415,Speaker,Quality is poor,1,Negative,25-04-2024 00:06,Thursday
+416,Smartphone,Worst experience ever 😡,1,Negative,06-04-2026 00:06,Monday
+417,Smartphone,Fine for daily use,3,Neutral,10-03-2025 00:06,Monday
+418,Tablet,Okay product but could improve,3,Neutral,08-02-2025 00:06,Saturday
+419,Smartwatch,Design is sleek and modern,5,Positive,30-05-2024 00:06,Thursday
+420,Smartwatch,Quality is poor,2,Negative,07-05-2024 00:06,Tuesday
+421,Tablet,Works as expected but could improve,3,Neutral,01-04-2025 00:07,Tuesday
+422,Smartphone,Okay product but could improve,3,Neutral,02-08-2025 00:07,Saturday
+423,Smartwatch,Totally worth the money 👍,5,Positive,01-10-2024 00:07,Tuesday
+424,Tablet,Quality is poor,1,Negative,31-03-2025 00:07,Monday
+425,Headphones,Not working properly but could improve,1,Negative,28-06-2024 00:07,Friday
+426,Smartwatch,Great quality and performance,5,Positive,23-12-2024 00:07,Monday
+427,TV,Very खराब product,2,Negative,16-09-2025 00:07,Tuesday
+428,Camera,Fine for daily use,3,Neutral,28-03-2025 00:07,Friday
+429,Laptop,Battery life is awesome,5,Positive,06-01-2026 00:07,Tuesday
+430,Camera,Works as expected,3,Neutral,17-10-2024 00:07,Thursday
+431,Accessories,Worst experience ever 😡 but could improve,2,Negative,01-04-2026 00:07,Wednesday
+432,TV,"Superb experience, highly recommend",5,Positive,05-09-2025 00:07,Friday
+433,TV,Okay product,3,Neutral,16-05-2025 00:07,Friday
+434,Accessories,Waste of money,2,Negative,25-06-2024 00:07,Tuesday
+435,Headphones,"Loved it, works perfectly but could improve",4,Positive,21-07-2025 00:07,Monday
+436,TV,Stopped working after few days,2,Negative,24-01-2026 00:07,Saturday
+437,Camera,Stopped working after few days,1,Negative,14-02-2026 00:07,Saturday
+438,Speaker,"Superb experience, highly recommend",4,Positive,11-08-2024 00:07,Sunday
+439,Smartphone,Normal experience but could improve,3,Neutral,27-03-2025 00:07,Thursday
+440,Laptop,Amazing product 😍,4,Positive,20-12-2025 00:07,Saturday
+441,Camera,Okay product,3,Neutral,14-10-2025 00:07,Tuesday
+442,Accessories,Totally worth the money 👍,5,Positive,26-11-2025 00:07,Wednesday
+443,Camera,Stopped working after few days but could improve,2,Negative,20-06-2024 00:07,Thursday
+444,Laptop,"Superb experience, highly recommend",4,Positive,09-01-2026 00:07,Friday
+445,Tablet,Quality is poor,1,Negative,22-04-2025 00:07,Tuesday
+446,Smartphone,Great quality and performance but could improve,4,Positive,21-09-2025 00:07,Sunday
+447,TV,Decent but could be better,3,Neutral,31-08-2025 00:07,Sunday
+448,Smartwatch,Design is sleek and modern,5,Positive,27-10-2025 00:07,Monday
+449,Smartwatch,"Loved it, works perfectly",5,Positive,21-09-2025 00:07,Sunday
+450,Camera,Amazing product 😍,4,Positive,13-04-2026 00:07,Monday
+451,Headphones,Battery life is awesome,4,Positive,30-12-2025 00:07,Tuesday
+452,Smartwatch,Battery drains too fast but could improve,1,Negative,03-10-2025 00:07,Friday
+453,Speaker,Quality is poor,1,Negative,09-02-2025 00:07,Sunday
+454,Camera,Design is sleek and modern,5,Positive,17-03-2026 00:07,Tuesday
+455,Speaker,Okay product but could improve,3,Neutral,29-03-2025 00:07,Saturday
+456,Smartwatch,Not working properly,1,Negative,29-10-2025 00:07,Wednesday
+457,Smartwatch,Average performance,3,Neutral,12-03-2025 00:07,Wednesday
+458,Tablet,Totally worth the money 👍,4,Positive,07-09-2024 00:07,Saturday
+459,Speaker,"Superb experience, highly recommend but could improve",4,Positive,14-06-2025 00:07,Saturday
+460,Tablet,Not bad not great,3,Neutral,05-11-2024 00:07,Tuesday
+461,Laptop,Not bad not great,3,Neutral,10-04-2026 00:07,Friday
+462,Camera,Stopped working after few days,1,Negative,22-08-2024 00:07,Thursday
+463,Headphones,Okay product,3,Neutral,21-05-2024 00:07,Tuesday
+464,Headphones,Decent but could be better,3,Neutral,06-04-2026 00:07,Monday
+465,Camera,Okay product,3,Neutral,14-04-2025 00:07,Monday
+466,Speaker,Very खराब product,2,Negative,07-09-2025 00:07,Sunday
+467,Tablet,Decent but could be better,3,Neutral,08-03-2026 00:07,Sunday
+468,Speaker,Great quality and performance,5,Positive,19-02-2026 00:07,Thursday
+469,Speaker,Quality is poor,1,Negative,04-07-2025 00:07,Friday
+470,Camera,Works as expected but could improve,3,Neutral,14-01-2025 00:07,Tuesday
+471,Tablet,Worst experience ever 😡,2,Negative,16-07-2025 00:07,Wednesday
+472,Laptop,Design is sleek and modern,5,Positive,08-11-2025 00:07,Saturday
+473,Accessories,Decent but could be better,3,Neutral,27-12-2025 00:07,Saturday
+474,Speaker,Great quality and performance but could improve,4,Positive,20-01-2025 00:07,Monday
+475,Tablet,Stopped working after few days but could improve,1,Negative,27-11-2025 00:07,Thursday
+476,Accessories,Amazing product 😍,4,Positive,01-05-2025 00:07,Thursday
+477,Smartwatch,Amazing product 😍,4,Positive,18-07-2025 00:07,Friday
+478,Speaker,"Superb experience, highly recommend",4,Positive,23-04-2025 00:07,Wednesday
+479,Tablet,Okay product,3,Neutral,19-09-2025 00:07,Friday
+480,Headphones,"Loved it, works perfectly",5,Positive,26-04-2024 00:07,Friday
+481,Laptop,Not bad not great,3,Neutral,23-01-2025 00:08,Thursday
+482,Camera,Not bad not great but could improve,3,Neutral,16-03-2025 00:08,Sunday
+483,Headphones,Quality is poor,2,Negative,23-12-2024 00:08,Monday
+484,Tablet,"Loved it, works perfectly",4,Positive,26-10-2025 00:08,Sunday
+485,Accessories,Not bad not great but could improve,3,Neutral,05-07-2024 00:08,Friday
+486,Laptop,Not working properly,1,Negative,11-09-2025 00:08,Thursday
+487,Smartphone,Not bad not great,3,Neutral,18-09-2025 00:08,Thursday
+488,Smartwatch,Amazing product 😍,5,Positive,22-07-2025 00:08,Tuesday
+489,Laptop,Stopped working after few days,1,Negative,28-10-2025 00:08,Tuesday
+490,Smartphone,"Loved it, works perfectly",5,Positive,14-07-2025 00:08,Monday
+491,Headphones,Not working properly,1,Negative,21-08-2024 00:08,Wednesday
+492,Laptop,Works as expected,3,Neutral,07-03-2025 00:08,Friday
+493,Smartphone,Waste of money but could improve,2,Negative,02-03-2026 00:08,Monday
+494,Accessories,Battery life is awesome,5,Positive,03-08-2025 00:08,Sunday
+495,TV,Design is sleek and modern,4,Positive,14-07-2024 00:08,Sunday
+496,Headphones,Waste of money,1,Negative,14-11-2024 00:08,Thursday
+497,TV,Great quality and performance but could improve,4,Positive,09-12-2025 00:08,Tuesday
+498,Speaker,Quality is poor,1,Negative,28-02-2026 00:08,Saturday
+499,Accessories,Okay product but could improve,3,Neutral,25-03-2026 00:08,Wednesday
+500,Camera,Average performance,3,Neutral,19-04-2025 00:08,Saturday
+501,TV,Waste of money,2,Negative,22-01-2025 00:08,Wednesday
+502,Smartphone,Fine for daily use,3,Neutral,10-01-2025 00:08,Friday
+503,Tablet,Decent but could be better,3,Neutral,11-05-2025 00:08,Sunday
+504,TV,Design is sleek and modern,5,Positive,10-09-2025 00:08,Wednesday
+505,Smartwatch,Not bad not great,3,Neutral,25-11-2025 00:08,Tuesday
+506,Tablet,Average performance,3,Neutral,15-10-2025 00:08,Wednesday
+507,Accessories,Decent but could be better but could improve,3,Neutral,27-11-2025 00:08,Thursday
+508,Camera,Amazing product 😍 but could improve,4,Positive,02-02-2026 00:08,Monday
+509,Accessories,Normal experience,3,Neutral,23-05-2024 00:08,Thursday
+510,TV,"Superb experience, highly recommend",5,Positive,08-03-2026 00:08,Sunday
+511,Laptop,Amazing product 😍,5,Positive,24-03-2025 00:08,Monday
+512,Camera,Worst experience ever 😡 but could improve,2,Negative,02-07-2024 00:08,Tuesday
+513,Tablet,Stopped working after few days,2,Negative,24-08-2025 00:08,Sunday
+514,Camera,Great quality and performance,5,Positive,05-07-2024 00:08,Friday
+515,Accessories,Worst experience ever 😡 but could improve,2,Negative,24-05-2024 00:08,Friday
+516,Smartwatch,Battery drains too fast but could improve,2,Negative,16-10-2025 00:08,Thursday
+517,Laptop,Normal experience but could improve,3,Neutral,04-12-2025 00:08,Thursday
+518,Camera,Stopped working after few days but could improve,2,Negative,27-11-2025 00:08,Thursday
+519,TV,Totally worth the money 👍 but could improve,4,Positive,13-12-2025 00:08,Saturday
+520,Smartphone,Normal experience,3,Neutral,07-08-2025 00:08,Thursday
+521,Accessories,Battery drains too fast,1,Negative,14-06-2025 00:08,Saturday
+522,Laptop,Quality is poor but could improve,1,Negative,10-05-2025 00:08,Saturday
+523,Smartphone,Totally worth the money 👍 but could improve,5,Positive,17-02-2025 00:08,Monday
+524,Headphones,"Superb experience, highly recommend",4,Positive,12-10-2024 00:08,Saturday
+525,Laptop,"Superb experience, highly recommend",5,Positive,05-01-2026 00:08,Monday
+526,Speaker,Totally worth the money 👍,4,Positive,18-09-2025 00:08,Thursday
+527,Laptop,Stopped working after few days,1,Negative,08-06-2025 00:08,Sunday
+528,Camera,Fine for daily use,3,Neutral,16-04-2025 00:08,Wednesday
+529,TV,Worst experience ever 😡,1,Negative,27-06-2024 00:08,Thursday
+530,Speaker,Design is sleek and modern,5,Positive,13-09-2025 00:08,Saturday
+531,Accessories,Battery drains too fast,1,Negative,29-10-2024 00:08,Tuesday
+532,Accessories,Fine for daily use but could improve,3,Neutral,29-08-2024 00:08,Thursday
+533,Laptop,Great quality and performance,4,Positive,19-02-2025 00:08,Wednesday
+534,Speaker,"Loved it, works perfectly",4,Positive,02-04-2026 00:08,Thursday
+535,Camera,Quality is poor but could improve,1,Negative,02-11-2025 00:08,Sunday
+536,Camera,Totally worth the money 👍 but could improve,4,Positive,15-07-2024 00:08,Monday
+537,Laptop,Design is sleek and modern,4,Positive,30-08-2024 00:08,Friday
+538,Smartphone,"Superb experience, highly recommend",4,Positive,17-11-2024 00:08,Sunday
+539,Speaker,Works as expected,3,Neutral,10-08-2024 00:08,Saturday
+540,Headphones,Very खराब product,1,Negative,31-10-2025 00:08,Friday
+541,Smartwatch,Totally worth the money 👍,4,Positive,26-10-2025 00:09,Sunday
+542,Tablet,"Loved it, works perfectly",5,Positive,28-03-2026 00:09,Saturday
+543,Camera,"Superb experience, highly recommend",5,Positive,11-02-2025 00:09,Tuesday
+544,Laptop,Works as expected,3,Neutral,01-06-2024 00:09,Saturday
+545,TV,Design is sleek and modern,4,Positive,23-10-2024 00:09,Wednesday
+546,Accessories,Average performance,3,Neutral,28-03-2026 00:09,Saturday
+547,Smartphone,Okay product,3,Neutral,12-03-2026 00:09,Thursday
+548,Laptop,Very खराब product but could improve,2,Negative,03-12-2024 00:09,Tuesday
+549,Camera,Fine for daily use,3,Neutral,21-10-2024 00:09,Monday
+550,Headphones,Totally worth the money 👍,4,Positive,09-05-2025 00:09,Friday
+551,Smartphone,Great quality and performance but could improve,4,Positive,23-09-2025 00:09,Tuesday
+552,Smartphone,Waste of money,1,Negative,16-09-2025 00:09,Tuesday
+553,Laptop,Quality is poor,1,Negative,02-08-2025 00:09,Saturday
+554,Tablet,Normal experience,3,Neutral,03-01-2026 00:09,Saturday
+555,Camera,Decent but could be better but could improve,3,Neutral,21-08-2024 00:09,Wednesday
+556,TV,Battery life is awesome,4,Positive,18-11-2025 00:09,Tuesday
+557,Speaker,Waste of money,2,Negative,05-07-2024 00:09,Friday
+558,Headphones,Decent but could be better,3,Neutral,23-07-2025 00:09,Wednesday
+559,Camera,"Superb experience, highly recommend",5,Positive,05-09-2024 00:09,Thursday
+560,Smartphone,Battery drains too fast,2,Negative,28-11-2025 00:09,Friday
+561,Smartphone,Amazing product 😍 but could improve,5,Positive,22-08-2025 00:09,Friday
+562,TV,"Loved it, works perfectly",5,Positive,24-04-2025 00:09,Thursday
+563,TV,Works as expected,3,Neutral,16-03-2026 00:09,Monday
+564,Headphones,Stopped working after few days,1,Negative,18-02-2025 00:09,Tuesday
+565,Speaker,Great quality and performance,4,Positive,25-01-2025 00:09,Saturday
+566,TV,Normal experience,3,Neutral,19-01-2026 00:09,Monday
+567,Smartphone,Decent but could be better,3,Neutral,31-03-2025 00:09,Monday
+568,Speaker,Average performance,3,Neutral,16-10-2025 00:09,Thursday
+569,Headphones,Average performance,3,Neutral,12-08-2024 00:09,Monday
+570,Accessories,Stopped working after few days but could improve,1,Negative,15-02-2025 00:09,Saturday
+571,Headphones,Great quality and performance,4,Positive,21-03-2026 00:09,Saturday
+572,Camera,Decent but could be better,3,Neutral,22-06-2024 00:09,Saturday
+573,Speaker,Works as expected,3,Neutral,20-08-2024 00:09,Tuesday
+574,Smartphone,Decent but could be better but could improve,3,Neutral,07-12-2024 00:09,Saturday
+575,Smartphone,Okay product,3,Neutral,28-11-2025 00:09,Friday
+576,Accessories,Okay product,3,Neutral,12-05-2024 00:09,Sunday
+577,Smartwatch,Totally worth the money 👍,5,Positive,18-03-2026 00:09,Wednesday
+578,Camera,Waste of money,2,Negative,19-05-2024 00:09,Sunday
+579,TV,Normal experience but could improve,3,Neutral,30-10-2024 00:09,Wednesday
+580,Laptop,"Superb experience, highly recommend",4,Positive,23-11-2024 00:09,Saturday
+581,Tablet,"Loved it, works perfectly",4,Positive,03-01-2026 00:09,Saturday
+582,Headphones,Decent but could be better but could improve,3,Neutral,01-11-2024 00:09,Friday
+583,Laptop,"Superb experience, highly recommend",5,Positive,22-06-2024 00:09,Saturday
+584,Camera,Decent but could be better but could improve,3,Neutral,05-10-2024 00:09,Saturday
+585,TV,Fine for daily use,3,Neutral,11-06-2025 00:09,Wednesday
+586,Tablet,Not bad not great,3,Neutral,06-02-2026 00:09,Friday
+587,Camera,Quality is poor,1,Negative,11-07-2025 00:09,Friday
+588,Camera,Not working properly but could improve,1,Negative,09-01-2026 00:09,Friday
+589,Laptop,Okay product,3,Neutral,21-04-2024 00:09,Sunday
+590,Smartwatch,Quality is poor,1,Negative,26-07-2025 00:09,Saturday
+591,Camera,Amazing product 😍,4,Positive,18-02-2025 00:09,Tuesday
+592,Smartphone,Decent but could be better but could improve,3,Neutral,28-07-2025 00:09,Monday
+593,Speaker,Fine for daily use,3,Neutral,18-01-2026 00:09,Sunday
+594,Smartphone,Battery life is awesome but could improve,4,Positive,31-08-2024 00:09,Saturday
+595,Tablet,Battery life is awesome,5,Positive,22-02-2025 00:09,Saturday
+596,Laptop,Very खराब product,2,Negative,21-12-2025 00:09,Sunday
+597,Accessories,Fine for daily use,3,Neutral,23-01-2025 00:09,Thursday
+598,Camera,Okay product,3,Neutral,03-03-2026 00:09,Tuesday
+599,Tablet,Totally worth the money 👍 but could improve,4,Positive,24-08-2025 00:09,Sunday
+600,Laptop,Totally worth the money 👍,5,Positive,26-03-2025 00:09,Wednesday
+601,Smartphone,Totally worth the money 👍,5,Positive,30-09-2024 00:10,Monday
+602,Smartphone,Battery life is awesome but could improve,5,Positive,16-08-2024 00:10,Friday
+603,Laptop,Worst experience ever 😡,2,Negative,21-10-2024 00:10,Monday
+604,Camera,Very खराब product,1,Negative,12-11-2024 00:10,Tuesday
+605,Smartwatch,Totally worth the money 👍 but could improve,4,Positive,16-08-2024 00:10,Friday
+606,TV,Very खराब product but could improve,1,Negative,15-04-2025 00:10,Tuesday
+607,Smartphone,"Superb experience, highly recommend",4,Positive,16-02-2026 00:10,Monday
+608,Tablet,Not working properly,1,Negative,30-04-2025 00:10,Wednesday
+609,TV,Not working properly but could improve,2,Negative,11-12-2025 00:10,Thursday
+610,TV,"Superb experience, highly recommend",5,Positive,23-03-2026 00:10,Monday
+611,Camera,Decent but could be better,3,Neutral,24-02-2025 00:10,Monday
+612,Smartwatch,Design is sleek and modern,4,Positive,17-04-2026 00:10,Friday
+613,Tablet,Battery life is awesome,5,Positive,03-03-2025 00:10,Monday
+614,TV,Okay product,3,Neutral,21-06-2024 00:10,Friday
+615,Accessories,Battery drains too fast,1,Negative,20-08-2024 00:10,Tuesday
+616,TV,Normal experience but could improve,3,Neutral,15-07-2024 00:10,Monday
+617,Accessories,Amazing product 😍,4,Positive,04-10-2024 00:10,Friday
+618,Camera,Worst experience ever 😡,2,Negative,27-12-2025 00:10,Saturday
+619,Accessories,Quality is poor,2,Negative,03-05-2025 00:10,Saturday
+620,Speaker,Decent but could be better,3,Neutral,28-05-2025 00:10,Wednesday
+621,Smartphone,"Loved it, works perfectly",5,Positive,01-02-2025 00:10,Saturday
+622,TV,Waste of money,2,Negative,28-09-2025 00:10,Sunday
+623,Tablet,Battery life is awesome,5,Positive,31-05-2025 00:10,Saturday
+624,Camera,Totally worth the money 👍,4,Positive,15-06-2025 00:10,Sunday
+625,Accessories,Not bad not great but could improve,3,Neutral,10-09-2024 00:10,Tuesday
+626,TV,Works as expected,3,Neutral,10-03-2025 00:10,Monday
+627,TV,"Superb experience, highly recommend",5,Positive,10-03-2026 00:10,Tuesday
+628,Tablet,Not working properly,1,Negative,10-05-2024 00:10,Friday
+629,Tablet,"Loved it, works perfectly",5,Positive,08-01-2026 00:10,Thursday
+630,Accessories,Battery life is awesome,5,Positive,22-08-2024 00:10,Thursday
+631,Accessories,Battery drains too fast,1,Negative,02-11-2025 00:10,Sunday
+632,Smartphone,Battery life is awesome,4,Positive,21-03-2025 00:10,Friday
+633,Speaker,Waste of money,1,Negative,08-01-2025 00:10,Wednesday
+634,TV,Stopped working after few days but could improve,2,Negative,21-12-2024 00:10,Saturday
+635,Smartwatch,Battery life is awesome,5,Positive,25-06-2025 00:10,Wednesday
+636,Smartwatch,Fine for daily use but could improve,3,Neutral,04-07-2025 00:10,Friday
+637,Camera,Decent but could be better but could improve,3,Neutral,26-07-2025 00:10,Saturday
+638,Camera,Battery drains too fast,1,Negative,12-02-2026 00:10,Thursday
+639,TV,Great quality and performance,5,Positive,13-05-2025 00:10,Tuesday
+640,Smartphone,Okay product,3,Neutral,26-08-2025 00:10,Tuesday
+641,TV,Stopped working after few days but could improve,2,Negative,04-03-2026 00:10,Wednesday
+642,TV,Battery drains too fast,2,Negative,21-05-2024 00:10,Tuesday
+643,Laptop,Battery drains too fast,1,Negative,28-01-2026 00:10,Wednesday
+644,Accessories,Decent but could be better,3,Neutral,25-12-2024 00:10,Wednesday
+645,Headphones,Stopped working after few days but could improve,2,Negative,03-08-2024 00:10,Saturday
+646,Speaker,Average performance,3,Neutral,12-05-2025 00:10,Monday
+647,Camera,Battery life is awesome,4,Positive,23-02-2026 00:10,Monday
+648,Tablet,Battery life is awesome but could improve,5,Positive,26-09-2024 00:10,Thursday
+649,Tablet,Great quality and performance but could improve,5,Positive,25-06-2024 00:10,Tuesday
+650,Camera,Fine for daily use but could improve,3,Neutral,15-08-2025 00:10,Friday
+651,Speaker,"Loved it, works perfectly",5,Positive,02-12-2025 00:10,Tuesday
+652,Smartwatch,Battery life is awesome,5,Positive,01-06-2024 00:10,Saturday
+653,TV,Not working properly,1,Negative,20-08-2024 00:10,Tuesday
+654,Laptop,Decent but could be better,3,Neutral,02-09-2025 00:10,Tuesday
+655,Smartphone,Works as expected,3,Neutral,21-02-2025 00:10,Friday
+656,TV,Battery life is awesome but could improve,5,Positive,19-03-2025 00:10,Wednesday
+657,Headphones,Design is sleek and modern but could improve,4,Positive,19-11-2024 00:10,Tuesday
+658,Smartwatch,"Superb experience, highly recommend",5,Positive,09-10-2025 00:10,Thursday
+659,Smartwatch,Normal experience,3,Neutral,19-04-2024 00:10,Friday
+660,TV,Not working properly,1,Negative,03-12-2025 00:10,Wednesday
+661,Smartwatch,Very खराब product,1,Negative,17-12-2025 00:11,Wednesday
+662,Smartphone,Not working properly,2,Negative,22-02-2026 00:11,Sunday
+663,Headphones,Waste of money,2,Negative,28-06-2025 00:11,Saturday
+664,Speaker,Works as expected,3,Neutral,02-06-2025 00:11,Monday
+665,Camera,Not bad not great,3,Neutral,24-12-2024 00:11,Tuesday
+666,Headphones,Battery life is awesome but could improve,4,Positive,13-01-2025 00:11,Monday
+667,Smartwatch,Okay product,3,Neutral,04-09-2025 00:11,Thursday
+668,Smartphone,Not working properly but could improve,2,Negative,15-05-2025 00:11,Thursday
+669,Accessories,Waste of money,1,Negative,12-05-2025 00:11,Monday
+670,Accessories,"Loved it, works perfectly but could improve",4,Positive,04-01-2025 00:11,Saturday
+671,Smartphone,Quality is poor but could improve,1,Negative,08-12-2024 00:11,Sunday
+672,Camera,Totally worth the money 👍 but could improve,4,Positive,15-08-2025 00:11,Friday
+673,Tablet,Fine for daily use,3,Neutral,23-03-2026 00:11,Monday
+674,Headphones,Okay product but could improve,3,Neutral,27-01-2025 00:11,Monday
+675,Accessories,Battery life is awesome but could improve,4,Positive,27-05-2025 00:11,Tuesday
+676,Headphones,Great quality and performance,4,Positive,02-10-2024 00:11,Wednesday
+677,Headphones,"Superb experience, highly recommend but could improve",4,Positive,18-03-2025 00:11,Tuesday
+678,Smartwatch,Worst experience ever 😡,2,Negative,25-11-2024 00:11,Monday
+679,Laptop,"Loved it, works perfectly",5,Positive,29-03-2025 00:11,Saturday
+680,Laptop,Decent but could be better but could improve,3,Neutral,06-06-2024 00:11,Thursday
+681,Speaker,Decent but could be better,3,Neutral,29-03-2026 00:11,Sunday
+682,Camera,Fine for daily use but could improve,3,Neutral,09-11-2025 00:11,Sunday
+683,Speaker,Okay product but could improve,3,Neutral,08-01-2026 00:11,Thursday
+684,Speaker,Design is sleek and modern,5,Positive,02-07-2025 00:11,Wednesday
+685,Camera,"Superb experience, highly recommend",5,Positive,13-10-2024 00:11,Sunday
+686,Smartphone,Average performance,3,Neutral,10-04-2026 00:11,Friday
+687,Camera,Great quality and performance,5,Positive,20-06-2024 00:11,Thursday
+688,Smartphone,Design is sleek and modern,5,Positive,06-11-2024 00:11,Wednesday
+689,Laptop,"Loved it, works perfectly",5,Positive,21-04-2024 00:11,Sunday
+690,Speaker,"Loved it, works perfectly",5,Positive,21-10-2024 00:11,Monday
+691,Tablet,Battery drains too fast,1,Negative,11-04-2026 00:11,Saturday
+692,Accessories,Battery drains too fast,1,Negative,18-12-2024 00:11,Wednesday
+693,Headphones,Battery drains too fast but could improve,1,Negative,16-10-2024 00:11,Wednesday
+694,Camera,Stopped working after few days,1,Negative,29-10-2025 00:11,Wednesday
+695,TV,Amazing product 😍 but could improve,4,Positive,17-02-2026 00:11,Tuesday
+696,Smartphone,Battery drains too fast,2,Negative,10-10-2025 00:11,Friday
+697,Tablet,Okay product,3,Neutral,22-02-2026 00:11,Sunday
+698,Camera,Design is sleek and modern,4,Positive,30-10-2024 00:11,Wednesday
+699,Headphones,Decent but could be better,3,Neutral,18-09-2024 00:11,Wednesday
+700,Smartwatch,Quality is poor,2,Negative,02-02-2025 00:11,Sunday
+701,Camera,Design is sleek and modern but could improve,4,Positive,25-01-2026 00:11,Sunday
+702,Smartwatch,Amazing product 😍,5,Positive,03-08-2024 00:11,Saturday
+703,Speaker,Stopped working after few days,1,Negative,20-05-2025 00:11,Tuesday
+704,Camera,Great quality and performance but could improve,5,Positive,15-09-2025 00:11,Monday
+705,Smartwatch,Average performance,3,Neutral,06-01-2025 00:11,Monday
+706,Tablet,Not bad not great but could improve,3,Neutral,02-07-2024 00:11,Tuesday
+707,Camera,Not working properly,1,Negative,10-05-2025 00:11,Saturday
+708,Tablet,Not working properly but could improve,1,Negative,16-06-2025 00:11,Monday
+709,Smartphone,Worst experience ever 😡,2,Negative,05-04-2026 00:11,Sunday
+710,Laptop,Stopped working after few days but could improve,2,Negative,28-11-2024 00:11,Thursday
+711,Tablet,Battery life is awesome,5,Positive,07-04-2026 00:11,Tuesday
+712,Smartphone,Average performance but could improve,3,Neutral,20-09-2024 00:11,Friday
+713,Laptop,Very खराब product but could improve,1,Negative,01-06-2024 00:11,Saturday
+714,Headphones,Normal experience,3,Neutral,11-01-2026 00:11,Sunday
+715,Camera,"Superb experience, highly recommend",4,Positive,02-01-2026 00:11,Friday
+716,Laptop,Design is sleek and modern,4,Positive,09-05-2024 00:11,Thursday
+717,Tablet,Not bad not great,3,Neutral,25-05-2024 00:11,Saturday
+718,Smartphone,Decent but could be better but could improve,3,Neutral,16-10-2025 00:11,Thursday
+719,TV,Totally worth the money 👍,4,Positive,07-10-2025 00:11,Tuesday
+720,Headphones,Works as expected,3,Neutral,07-02-2025 00:11,Friday
+721,Camera,Waste of money but could improve,2,Negative,30-12-2025 00:12,Tuesday
+722,Smartwatch,Worst experience ever 😡,1,Negative,27-04-2024 00:12,Saturday
+723,Camera,"Loved it, works perfectly but could improve",4,Positive,21-11-2025 00:12,Friday
+724,Smartwatch,Battery drains too fast but could improve,2,Negative,16-05-2024 00:12,Thursday
+725,Speaker,Decent but could be better,3,Neutral,27-12-2024 00:12,Friday
+726,Smartwatch,Great quality and performance,4,Positive,27-11-2024 00:12,Wednesday
+727,Headphones,Normal experience,3,Neutral,10-01-2026 00:12,Saturday
+728,Speaker,Totally worth the money 👍,5,Positive,04-02-2026 00:12,Wednesday
+729,Speaker,Decent but could be better but could improve,3,Neutral,21-12-2025 00:12,Sunday
+730,Camera,Amazing product 😍,4,Positive,31-07-2025 00:12,Thursday
+731,Tablet,Worst experience ever 😡 but could improve,2,Negative,06-08-2025 00:12,Wednesday
+732,Camera,Battery drains too fast,1,Negative,17-05-2025 00:12,Saturday
+733,Accessories,Normal experience,3,Neutral,21-02-2025 00:12,Friday
+734,Camera,Battery life is awesome,4,Positive,17-01-2026 00:12,Saturday
+735,Speaker,Not working properly but could improve,1,Negative,22-01-2026 00:12,Thursday
+736,Tablet,Not bad not great but could improve,3,Neutral,15-09-2024 00:12,Sunday
+737,Laptop,Worst experience ever 😡,1,Negative,20-01-2025 00:12,Monday
+738,Accessories,Not working properly,2,Negative,25-05-2025 00:12,Sunday
+739,Tablet,Great quality and performance,5,Positive,29-06-2024 00:12,Saturday
+740,Headphones,"Loved it, works perfectly but could improve",4,Positive,20-01-2026 00:12,Tuesday
+741,Accessories,Worst experience ever 😡,2,Negative,13-05-2024 00:12,Monday
+742,Smartwatch,Average performance but could improve,3,Neutral,04-03-2025 00:12,Tuesday
+743,Accessories,Amazing product 😍,4,Positive,12-02-2026 00:12,Thursday
+744,Camera,Average performance but could improve,3,Neutral,13-06-2024 00:12,Thursday
+745,Smartwatch,Normal experience but could improve,3,Neutral,16-08-2025 00:12,Saturday
+746,Camera,Quality is poor,2,Negative,09-01-2026 00:12,Friday
+747,Speaker,"Loved it, works perfectly",4,Positive,04-07-2024 00:12,Thursday
+748,Camera,Okay product,3,Neutral,15-09-2024 00:12,Sunday
+749,Tablet,Decent but could be better,3,Neutral,29-07-2024 00:12,Monday
+750,TV,"Superb experience, highly recommend",4,Positive,21-03-2026 00:12,Saturday
+751,Smartwatch,"Superb experience, highly recommend but could improve",5,Positive,02-07-2025 00:12,Wednesday
+752,Tablet,Decent but could be better but could improve,3,Neutral,09-01-2026 00:12,Friday
+753,Smartphone,Worst experience ever 😡 but could improve,1,Negative,28-04-2025 00:12,Monday
+754,Tablet,Works as expected,3,Neutral,06-07-2025 00:12,Sunday
+755,Accessories,Great quality and performance,4,Positive,05-07-2025 00:12,Saturday
+756,Accessories,"Superb experience, highly recommend but could improve",5,Positive,21-03-2026 00:12,Saturday
+757,Camera,Totally worth the money 👍 but could improve,5,Positive,02-09-2025 00:12,Tuesday
+758,Tablet,Amazing product 😍,4,Positive,14-05-2024 00:12,Tuesday
+759,Laptop,Works as expected but could improve,3,Neutral,02-08-2024 00:12,Friday
+760,Smartphone,Not working properly,2,Negative,27-10-2025 00:12,Monday
+761,Headphones,Works as expected,3,Neutral,08-05-2025 00:12,Thursday
+762,Camera,Waste of money,1,Negative,24-11-2025 00:12,Monday
+763,Laptop,Not bad not great but could improve,3,Neutral,10-07-2025 00:12,Thursday
+764,Headphones,Works as expected,3,Neutral,30-10-2025 00:12,Thursday
+765,Tablet,Amazing product 😍,5,Positive,09-03-2025 00:12,Sunday
+766,Accessories,"Loved it, works perfectly",4,Positive,21-08-2024 00:12,Wednesday
+767,Tablet,Very खराब product but could improve,1,Negative,04-08-2024 00:12,Sunday
+768,Smartwatch,Quality is poor,1,Negative,20-04-2025 00:12,Sunday
+769,Smartphone,Battery life is awesome but could improve,4,Positive,01-09-2025 00:12,Monday
+770,Smartwatch,Fine for daily use,3,Neutral,03-04-2026 00:12,Friday
+771,Headphones,Battery drains too fast but could improve,1,Negative,14-08-2025 00:12,Thursday
+772,Speaker,Average performance but could improve,3,Neutral,23-02-2025 00:12,Sunday
+773,Smartphone,Not working properly but could improve,2,Negative,26-07-2025 00:12,Saturday
+774,TV,Average performance,3,Neutral,25-11-2024 00:12,Monday
+775,Headphones,Battery life is awesome,4,Positive,24-05-2024 00:12,Friday
+776,Laptop,"Loved it, works perfectly but could improve",4,Positive,07-04-2025 00:12,Monday
+777,Headphones,Works as expected,3,Neutral,01-12-2025 00:12,Monday
+778,Smartwatch,Fine for daily use,3,Neutral,19-08-2025 00:12,Tuesday
+779,Tablet,Battery life is awesome,5,Positive,14-05-2024 00:12,Tuesday
+780,Tablet,Decent but could be better but could improve,3,Neutral,11-09-2025 00:12,Thursday
+781,Smartwatch,Totally worth the money 👍,5,Positive,25-03-2026 00:13,Wednesday
+782,Headphones,Decent but could be better,3,Neutral,15-04-2025 00:13,Tuesday
+783,Speaker,Okay product,3,Neutral,12-01-2026 00:13,Monday
+784,Smartwatch,"Loved it, works perfectly but could improve",5,Positive,03-02-2025 00:13,Monday
+785,Laptop,Very खराब product but could improve,2,Negative,21-10-2025 00:13,Tuesday
+786,Tablet,Works as expected,3,Neutral,30-12-2025 00:13,Tuesday
+787,Smartphone,Normal experience,3,Neutral,17-03-2025 00:13,Monday
+788,Tablet,Totally worth the money 👍,5,Positive,29-04-2024 00:13,Monday
+789,Accessories,Stopped working after few days,1,Negative,04-05-2024 00:13,Saturday
+790,Accessories,"Superb experience, highly recommend",5,Positive,08-11-2024 00:13,Friday
+791,Laptop,Battery drains too fast,2,Negative,28-12-2024 00:13,Saturday
+792,Tablet,Average performance,3,Neutral,30-03-2025 00:13,Sunday
+793,Smartwatch,Works as expected but could improve,3,Neutral,28-11-2025 00:13,Friday
+794,Tablet,Battery life is awesome,5,Positive,23-11-2024 00:13,Saturday
+795,TV,"Loved it, works perfectly",5,Positive,03-12-2024 00:13,Tuesday
+796,Smartphone,"Loved it, works perfectly",4,Positive,20-01-2026 00:13,Tuesday
+797,Camera,Okay product,3,Neutral,14-06-2025 00:13,Saturday
+798,TV,Stopped working after few days,2,Negative,19-03-2026 00:13,Thursday
+799,Speaker,Battery life is awesome,5,Positive,31-07-2025 00:13,Thursday
+800,Smartphone,Totally worth the money 👍,4,Positive,22-01-2026 00:13,Thursday
+801,Smartwatch,Decent but could be better but could improve,3,Neutral,16-08-2025 00:13,Saturday
+802,Accessories,Stopped working after few days,1,Negative,24-08-2024 00:13,Saturday
+803,TV,Okay product but could improve,3,Neutral,16-10-2025 00:13,Thursday
+804,Smartphone,Not bad not great,3,Neutral,28-08-2025 00:13,Thursday
+805,TV,Okay product,3,Neutral,24-12-2025 00:13,Wednesday
+806,TV,Worst experience ever 😡 but could improve,2,Negative,25-04-2024 00:13,Thursday
+807,Accessories,Waste of money,1,Negative,08-05-2024 00:13,Wednesday
+808,Smartphone,Average performance but could improve,3,Neutral,19-02-2026 00:13,Thursday
+809,Laptop,Decent but could be better,3,Neutral,07-06-2024 00:13,Friday
+810,Smartwatch,"Loved it, works perfectly but could improve",5,Positive,11-08-2024 00:13,Sunday
+811,Speaker,Design is sleek and modern,4,Positive,06-12-2025 00:13,Saturday
+812,Smartphone,Design is sleek and modern but could improve,5,Positive,23-08-2025 00:13,Saturday
+813,Tablet,Totally worth the money 👍 but could improve,5,Positive,07-12-2024 00:13,Saturday
+814,Camera,Okay product but could improve,3,Neutral,16-11-2025 00:13,Sunday
+815,Smartphone,Battery drains too fast,2,Negative,17-10-2024 00:13,Thursday
+816,Smartphone,Great quality and performance,4,Positive,11-10-2025 00:13,Saturday
+817,Tablet,Okay product but could improve,3,Neutral,11-06-2025 00:13,Wednesday
+818,TV,Waste of money,1,Negative,10-11-2025 00:13,Monday
+819,TV,Battery life is awesome,4,Positive,19-02-2025 00:13,Wednesday
+820,TV,Battery drains too fast,2,Negative,08-08-2025 00:13,Friday
+821,Tablet,Not bad not great but could improve,3,Neutral,14-11-2024 00:13,Thursday
+822,Smartwatch,Worst experience ever 😡,2,Negative,25-04-2025 00:13,Friday
+823,Smartwatch,Fine for daily use but could improve,3,Neutral,01-02-2026 00:13,Sunday
+824,Speaker,Totally worth the money 👍 but could improve,5,Positive,19-02-2026 00:13,Thursday
+825,Smartwatch,Stopped working after few days but could improve,1,Negative,02-03-2026 00:13,Monday
+826,Smartphone,Worst experience ever 😡,2,Negative,11-01-2025 00:13,Saturday
+827,Speaker,Quality is poor,1,Negative,26-02-2026 00:13,Thursday
+828,Smartwatch,Design is sleek and modern but could improve,5,Positive,01-09-2025 00:13,Monday
+829,Smartphone,Great quality and performance,4,Positive,18-12-2025 00:13,Thursday
+830,Accessories,Quality is poor,1,Negative,26-02-2025 00:13,Wednesday
+831,Smartphone,Amazing product 😍,4,Positive,24-09-2024 00:13,Tuesday
+832,Tablet,Great quality and performance but could improve,4,Positive,01-01-2025 00:13,Wednesday
+833,Smartphone,Design is sleek and modern,5,Positive,31-10-2024 00:13,Thursday
+834,Speaker,Not bad not great,3,Neutral,17-08-2024 00:13,Saturday
+835,Tablet,Stopped working after few days but could improve,2,Negative,10-08-2024 00:13,Saturday
+836,Accessories,Amazing product 😍,4,Positive,11-04-2026 00:13,Saturday
+837,Tablet,Stopped working after few days,2,Negative,14-05-2024 00:13,Tuesday
+838,Camera,Amazing product 😍 but could improve,5,Positive,01-03-2026 00:13,Sunday
+839,Camera,Totally worth the money 👍,4,Positive,20-02-2026 00:13,Friday
+840,Smartwatch,Battery drains too fast,2,Negative,16-07-2024 00:13,Tuesday
+841,TV,Quality is poor,2,Negative,21-10-2025 00:14,Tuesday
+842,Laptop,Stopped working after few days,1,Negative,17-09-2025 00:14,Wednesday
+843,Smartwatch,Normal experience,3,Neutral,10-08-2024 00:14,Saturday
+844,Smartphone,Great quality and performance,4,Positive,06-06-2024 00:14,Thursday
+845,Smartphone,Amazing product 😍,5,Positive,14-08-2025 00:14,Thursday
+846,Laptop,"Loved it, works perfectly",5,Positive,11-09-2025 00:14,Thursday
+847,Headphones,Normal experience but could improve,3,Neutral,06-04-2026 00:14,Monday
+848,Camera,Works as expected,3,Neutral,13-03-2026 00:14,Friday
+849,Camera,Battery drains too fast but could improve,1,Negative,16-08-2024 00:14,Friday
+850,Accessories,"Loved it, works perfectly but could improve",4,Positive,31-03-2026 00:14,Tuesday
+851,Camera,Fine for daily use,3,Neutral,24-12-2024 00:14,Tuesday
+852,Smartphone,Average performance,3,Neutral,13-01-2026 00:14,Tuesday
+853,Camera,Fine for daily use,3,Neutral,01-09-2025 00:14,Monday
+854,Smartwatch,Normal experience,3,Neutral,15-01-2025 00:14,Wednesday
+855,Smartphone,Totally worth the money 👍,4,Positive,19-08-2025 00:14,Tuesday
+856,Accessories,"Superb experience, highly recommend",5,Positive,11-06-2025 00:14,Wednesday
+857,Accessories,Not working properly but could improve,1,Negative,26-03-2026 00:14,Thursday
+858,Camera,Not working properly but could improve,1,Negative,16-09-2024 00:14,Monday
+859,Camera,Works as expected,3,Neutral,20-01-2026 00:14,Tuesday
+860,Tablet,Stopped working after few days,2,Negative,22-11-2025 00:14,Saturday
+861,Accessories,Great quality and performance but could improve,4,Positive,04-04-2026 00:14,Saturday
+862,Accessories,Stopped working after few days,2,Negative,28-10-2025 00:14,Tuesday
+863,Accessories,Great quality and performance,5,Positive,22-11-2024 00:14,Friday
+864,TV,Stopped working after few days but could improve,1,Negative,31-07-2024 00:14,Wednesday
+865,Speaker,Waste of money,1,Negative,22-07-2025 00:14,Tuesday
+866,Headphones,Quality is poor but could improve,1,Negative,21-04-2025 00:14,Monday
+867,Accessories,Great quality and performance,5,Positive,28-04-2025 00:14,Monday
+868,Tablet,Worst experience ever 😡,2,Negative,13-03-2025 00:14,Thursday
+869,Camera,"Loved it, works perfectly but could improve",5,Positive,03-01-2026 00:14,Saturday
+870,Headphones,Quality is poor but could improve,1,Negative,30-07-2024 00:14,Tuesday
+871,Camera,Totally worth the money 👍,4,Positive,30-11-2025 00:14,Sunday
+872,Tablet,Quality is poor,1,Negative,29-12-2025 00:14,Monday
+873,TV,"Loved it, works perfectly",4,Positive,06-01-2025 00:14,Monday
+874,Laptop,Battery life is awesome,5,Positive,28-02-2026 00:14,Saturday
+875,Smartwatch,Worst experience ever 😡,2,Negative,30-05-2025 00:14,Friday
+876,Smartphone,Amazing product 😍,5,Positive,19-05-2024 00:14,Sunday
+877,Tablet,Totally worth the money 👍 but could improve,5,Positive,11-06-2025 00:14,Wednesday
+878,Tablet,Worst experience ever 😡 but could improve,1,Negative,05-05-2024 00:14,Sunday
+879,Laptop,Fine for daily use but could improve,3,Neutral,03-03-2026 00:14,Tuesday
+880,Tablet,Worst experience ever 😡 but could improve,1,Negative,22-02-2026 00:14,Sunday
+881,Headphones,Battery life is awesome,5,Positive,01-12-2024 00:14,Sunday
+882,Camera,Amazing product 😍 but could improve,4,Positive,11-05-2024 00:14,Saturday
+883,Headphones,"Loved it, works perfectly but could improve",5,Positive,26-12-2025 00:14,Friday
+884,Headphones,Amazing product 😍 but could improve,5,Positive,30-08-2025 00:14,Saturday
+885,Tablet,Fine for daily use but could improve,3,Neutral,10-01-2026 00:14,Saturday
+886,Smartwatch,Decent but could be better,3,Neutral,21-06-2025 00:14,Saturday
+887,Camera,Battery life is awesome but could improve,4,Positive,18-08-2025 00:14,Monday
+888,Accessories,Decent but could be better but could improve,3,Neutral,15-04-2025 00:14,Tuesday
+889,TV,Average performance,3,Neutral,28-05-2024 00:14,Tuesday
+890,Camera,Worst experience ever 😡,2,Negative,25-10-2025 00:14,Saturday
+891,Accessories,Waste of money,1,Negative,04-05-2025 00:14,Sunday
+892,TV,Not working properly,2,Negative,01-06-2024 00:14,Saturday
+893,Smartwatch,Okay product,3,Neutral,01-08-2024 00:14,Thursday
+894,Tablet,Design is sleek and modern,4,Positive,28-01-2026 00:14,Wednesday
+895,Speaker,Fine for daily use,3,Neutral,12-10-2024 00:14,Saturday
+896,Tablet,Amazing product 😍,4,Positive,29-04-2024 00:14,Monday
+897,Smartphone,Totally worth the money 👍 but could improve,4,Positive,01-07-2025 00:14,Tuesday
+898,Headphones,Fine for daily use,3,Neutral,08-12-2025 00:14,Monday
+899,Smartphone,Amazing product 😍 but could improve,5,Positive,17-07-2025 00:14,Thursday
+900,Camera,Totally worth the money 👍,5,Positive,18-02-2026 00:14,Wednesday
+901,Smartwatch,Totally worth the money 👍,5,Positive,04-08-2024 00:15,Sunday
+902,Smartphone,Not bad not great,3,Neutral,11-03-2025 00:15,Tuesday
+903,Accessories,Amazing product 😍,5,Positive,15-05-2025 00:15,Thursday
+904,Accessories,Waste of money,1,Negative,19-02-2026 00:15,Thursday
+905,Headphones,Fine for daily use,3,Neutral,22-08-2024 00:15,Thursday
+906,TV,Quality is poor,2,Negative,29-12-2024 00:15,Sunday
+907,Tablet,Not bad not great,3,Neutral,04-08-2025 00:15,Monday
+908,Camera,"Superb experience, highly recommend",4,Positive,05-10-2024 00:15,Saturday
+909,Smartphone,Battery life is awesome,5,Positive,04-10-2025 00:15,Saturday
+910,Laptop,Very खराब product but could improve,1,Negative,12-11-2025 00:15,Wednesday
+911,Tablet,Decent but could be better,3,Neutral,06-11-2025 00:15,Thursday
+912,Accessories,Not working properly but could improve,2,Negative,14-03-2026 00:15,Saturday
+913,Tablet,Quality is poor but could improve,1,Negative,13-10-2025 00:15,Monday
+914,Smartphone,Okay product,3,Neutral,06-03-2025 00:15,Thursday
+915,Accessories,Battery drains too fast,1,Negative,09-12-2024 00:15,Monday
+916,Accessories,Battery life is awesome,5,Positive,19-02-2026 00:15,Thursday
+917,Speaker,Stopped working after few days,2,Negative,13-07-2025 00:15,Sunday
+918,Laptop,"Superb experience, highly recommend but could improve",5,Positive,28-11-2024 00:15,Thursday
+919,TV,Works as expected,3,Neutral,20-03-2026 00:15,Friday
+920,Accessories,Quality is poor,2,Negative,21-05-2024 00:15,Tuesday
+921,Tablet,Fine for daily use,3,Neutral,28-12-2025 00:15,Sunday
+922,Headphones,Design is sleek and modern but could improve,4,Positive,21-09-2024 00:15,Saturday
+923,Camera,Works as expected but could improve,3,Neutral,03-06-2024 00:15,Monday
+924,Accessories,Fine for daily use,3,Neutral,06-04-2025 00:15,Sunday
+925,Accessories,Quality is poor,1,Negative,04-11-2025 00:15,Tuesday
+926,Speaker,Stopped working after few days,2,Negative,27-06-2024 00:15,Thursday
+927,Tablet,Very खराब product,1,Negative,10-11-2025 00:15,Monday
+928,Speaker,Works as expected,3,Neutral,20-10-2024 00:15,Sunday
+929,Smartwatch,Great quality and performance,4,Positive,30-11-2025 00:15,Sunday
+930,Smartwatch,Normal experience,3,Neutral,27-07-2025 00:15,Sunday
+931,Tablet,"Loved it, works perfectly but could improve",4,Positive,24-11-2024 00:15,Sunday
+932,Camera,Totally worth the money 👍 but could improve,4,Positive,25-07-2024 00:15,Thursday
+933,Speaker,Not working properly,1,Negative,12-11-2024 00:15,Tuesday
+934,Laptop,Battery drains too fast but could improve,2,Negative,30-06-2025 00:15,Monday
+935,Accessories,Waste of money but could improve,2,Negative,31-07-2025 00:15,Thursday
+936,Tablet,Great quality and performance,5,Positive,17-08-2024 00:15,Saturday
+937,Accessories,Totally worth the money 👍 but could improve,5,Positive,03-04-2025 00:15,Thursday
+938,Smartwatch,Waste of money,2,Negative,25-05-2024 00:15,Saturday
+939,Smartphone,Normal experience but could improve,3,Neutral,08-10-2024 00:15,Tuesday
+940,Tablet,"Loved it, works perfectly",4,Positive,15-12-2025 00:15,Monday
+941,Laptop,Battery drains too fast,2,Negative,25-11-2025 00:15,Tuesday
+942,Smartwatch,Fine for daily use,3,Neutral,07-01-2026 00:15,Wednesday
+943,Camera,Totally worth the money 👍,5,Positive,19-08-2025 00:15,Tuesday
+944,Laptop,"Loved it, works perfectly",4,Positive,28-09-2024 00:15,Saturday
+945,Speaker,Amazing product 😍 but could improve,5,Positive,11-11-2024 00:15,Monday
+946,Smartphone,"Loved it, works perfectly",4,Positive,19-08-2024 00:15,Monday
+947,Smartphone,Design is sleek and modern,4,Positive,16-01-2025 00:15,Thursday
+948,Smartwatch,"Superb experience, highly recommend but could improve",4,Positive,27-12-2025 00:15,Saturday
+949,Tablet,Amazing product 😍,4,Positive,05-08-2024 00:15,Monday
+950,Speaker,"Superb experience, highly recommend but could improve",4,Positive,15-10-2024 00:15,Tuesday
+951,Camera,Battery life is awesome,5,Positive,04-12-2025 00:15,Thursday
+952,Tablet,Stopped working after few days,2,Negative,04-04-2025 00:15,Friday
+953,Speaker,Battery life is awesome,5,Positive,07-11-2024 00:15,Thursday
+954,Tablet,Great quality and performance,4,Positive,15-07-2024 00:15,Monday
+955,Laptop,Stopped working after few days but could improve,1,Negative,16-10-2024 00:15,Wednesday
+956,Laptop,Average performance but could improve,3,Neutral,15-02-2026 00:15,Sunday
+957,Headphones,Average performance,3,Neutral,18-06-2025 00:15,Wednesday
+958,Laptop,Battery life is awesome,5,Positive,16-02-2026 00:15,Monday
+959,Speaker,Works as expected,3,Neutral,23-08-2025 00:15,Saturday
+960,Tablet,Waste of money but could improve,1,Negative,20-04-2025 00:15,Sunday
+961,Smartphone,Normal experience,3,Neutral,19-05-2025 00:16,Monday
+962,Laptop,Not working properly,2,Negative,15-07-2025 00:16,Tuesday
+963,Headphones,Totally worth the money 👍,5,Positive,17-02-2025 00:16,Monday
+964,Headphones,Normal experience but could improve,3,Neutral,15-02-2025 00:16,Saturday
+965,Camera,Amazing product 😍,4,Positive,05-04-2025 00:16,Saturday
+966,Smartwatch,Worst experience ever 😡,1,Negative,22-10-2024 00:16,Tuesday
+967,Accessories,Design is sleek and modern,4,Positive,03-10-2024 00:16,Thursday
+968,Tablet,Totally worth the money 👍,4,Positive,17-01-2025 00:16,Friday
+969,Smartwatch,"Loved it, works perfectly but could improve",4,Positive,21-03-2025 00:16,Friday
+970,Speaker,"Loved it, works perfectly",4,Positive,09-01-2025 00:16,Thursday
+971,Tablet,Works as expected but could improve,3,Neutral,11-06-2025 00:16,Wednesday
+972,Camera,"Loved it, works perfectly",5,Positive,23-06-2025 00:16,Monday
+973,Laptop,Not working properly,2,Negative,27-11-2025 00:16,Thursday
+974,Smartphone,Not working properly,1,Negative,11-03-2025 00:16,Tuesday
+975,TV,Stopped working after few days but could improve,2,Negative,25-02-2026 00:16,Wednesday
+976,Camera,Very खराब product,1,Negative,13-09-2025 00:16,Saturday
+977,Tablet,Fine for daily use,3,Neutral,16-11-2024 00:16,Saturday
+978,Accessories,Not bad not great,3,Neutral,28-09-2024 00:16,Saturday
+979,Speaker,Not working properly,2,Negative,06-12-2025 00:16,Saturday
+980,Tablet,Worst experience ever 😡 but could improve,2,Negative,31-10-2025 00:16,Friday
+981,Smartphone,Very खराब product,2,Negative,01-02-2025 00:16,Saturday
+982,Camera,Okay product but could improve,3,Neutral,20-06-2025 00:16,Friday
+983,Smartwatch,Totally worth the money 👍 but could improve,4,Positive,02-11-2024 00:16,Saturday
+984,Laptop,Not working properly,1,Negative,13-01-2025 00:16,Monday
+985,Laptop,Totally worth the money 👍,5,Positive,30-03-2026 00:16,Monday
+986,Laptop,Battery drains too fast but could improve,1,Negative,09-08-2025 00:16,Saturday
+987,Headphones,Totally worth the money 👍,5,Positive,19-07-2025 00:16,Saturday
+988,Accessories,Worst experience ever 😡 but could improve,2,Negative,22-11-2024 00:16,Friday
+989,Accessories,Works as expected,3,Neutral,11-11-2024 00:16,Monday
+990,Laptop,Stopped working after few days,2,Negative,08-04-2025 00:16,Tuesday
+991,Speaker,"Loved it, works perfectly",4,Positive,02-05-2024 00:16,Thursday
+992,Laptop,"Superb experience, highly recommend but could improve",4,Positive,30-07-2024 00:16,Tuesday
+993,Laptop,Not bad not great,3,Neutral,19-10-2024 00:16,Saturday
+994,Tablet,Not working properly,1,Negative,21-07-2025 00:16,Monday
+995,Tablet,Not bad not great but could improve,3,Neutral,19-07-2025 00:16,Saturday
+996,Headphones,Great quality and performance but could improve,4,Positive,19-02-2025 00:16,Wednesday
+997,Smartwatch,Great quality and performance,5,Positive,24-04-2024 00:16,Wednesday
+998,Headphones,Very खराब product,1,Negative,28-09-2024 00:16,Saturday
+999,TV,Very खराब product but could improve,2,Negative,20-09-2025 00:16,Saturday
+1000,Speaker,Average performance,3,Neutral,25-10-2024 00:16,Friday
